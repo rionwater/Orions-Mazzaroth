@@ -40,20 +40,32 @@
         <p id="region-kind">CONSTELLATION REGION</p>
         <button id="open-in-library" type="button" disabled>Open in Library</button>
       </div>
-      <div class="chart" id="chart">
-        <svg id="star-chart" viewBox="0 0 700 520" role="img" aria-labelledby="chart-title chart-description">
-          <title id="chart-title">Constellation chart plotted from J2000.0 positions</title>
-          <desc id="chart-description">Star positions and line connections are adapted from Sky and Telescope's modern western sky-culture data. This chart is not for navigation.</desc>
-        </svg>
-        <div class="chart-label" id="chart-label">
-          <span>J2000.0 STAR POSITIONS</span>
-          <strong>Select a region</strong>
+      <div class="visual-pair">
+        <div class="chart" id="chart">
+          <svg id="star-chart" viewBox="0 0 700 520" role="img" aria-labelledby="chart-title chart-description">
+            <title id="chart-title">Constellation chart plotted from J2000.0 positions</title>
+            <desc id="chart-description">Star positions and line connections are adapted from Sky and Telescope's modern western sky-culture data. This chart is not for navigation.</desc>
+          </svg>
+          <div class="chart-label" id="chart-label">
+            <span>J2000.0 STAR POSITIONS</span>
+            <strong>Select a region</strong>
+          </div>
         </div>
+        <figure class="historical-plate">
+          <a id="historical-art-link" class="historical-art-link" href="assets/images/constellations/orion.jpg" target="_blank" rel="noopener noreferrer">
+            <img id="historical-art" src="assets/images/constellations/orion.jpg" alt="Sidney Hall's 1824 engraving depicts Orion as a hunter with a club and lion's hide." decoding="async">
+          </a>
+          <figcaption>
+            <span id="historical-plate-caption">Urania's Mirror · plate 29 · Orion</span>
+            <a id="historical-plate-source" href="https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Orion_(best_currently_available_version_-_2014).jpg" target="_blank" rel="noopener noreferrer">Plate scan</a>
+          </figcaption>
+        </figure>
       </div>
       <p class="source-note">
         Position and line source: Sky &amp; Telescope's Modern sky-culture chart, current as of 2014.
         Adapted and plotted here as a gnomonic view. Line figures are one atlas convention, not IAU boundaries;
-        some line points are intentionally near, rather than exactly on, a star.
+        some line points are intentionally near, rather than exactly on, a star. The historical engraving is
+        shown alongside, not geometrically registered to the modern chart.
         <a href="sources.html">Source and licence details</a>.
       </p>
       <div class="record-panel">

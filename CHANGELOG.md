@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased: Historical constellation figures
+- Paired all nine starter star charts with locally bundled plates from Sidney Hall's public-domain *Urania's Mirror*.
+- Added attribution, plate mapping and a note that historical figures are not geometrically aligned to modern coordinate charts.
+
 ## Unreleased: Sourced star map and creator page
 - Replaced manually placed constellation diagrams with charts plotted from J2000.0 coordinates.
 - Added attribution for the Sky & Telescope line-pattern dataset and its CC BY-SA 2.0 licence.

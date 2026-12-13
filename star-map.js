@@ -25,6 +25,62 @@
     Car: { alf: "Canopus", bet: "Miaplacidus", eps: "Avior", iot: "Aspidiske" },
     CMa: { alf: "Sirius", bet: "Mirzam", eps: "Adhara", dlt: "Wezen", eta: "Aludra", gam: "Muliphein" }
   };
+  var historicalPlates = {
+    Ori: {
+      src: "assets/images/constellations/orion.jpg",
+      alt: "An 1824 engraving of Orion as a hunter with a raised club and lion's hide.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Orion_(best_currently_available_version_-_2014).jpg",
+      caption: "Urania's Mirror · plate 29 · Orion"
+    },
+    Tau: {
+      src: "assets/images/constellations/taurus.jpg",
+      alt: "An 1824 engraving of Taurus as a bull, with Orion and neighboring figures.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Taurus.jpg",
+      caption: "Urania's Mirror · plate 17 · Taurus"
+    },
+    Leo: {
+      src: "assets/images/constellations/leo.jpg",
+      alt: "An 1824 engraving showing Leo Major and Leo Minor as lions.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Leo_Major_and_Leo_Minor.jpg",
+      caption: "Urania's Mirror · plate 20 · Leo Major and Leo Minor"
+    },
+    Lyr: {
+      src: "assets/images/constellations/lyra.jpg",
+      alt: "An 1824 engraving of the lyre of Lyra, among Cygnus and neighboring figures.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Lacerta,_Cygnus,_Lyra,_Vulpecula_and_Anser.jpg",
+      caption: "Urania's Mirror · plate 14 · Lyra and neighboring figures"
+    },
+    PsA: {
+      src: "assets/images/constellations/piscis-austrinus.jpg",
+      alt: "An 1824 engraving of Aquarius pouring water toward Piscis Australis, the Southern Fish.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Aquarius,_Piscis_Australis_%26_Ballon_Aerostatique.jpg",
+      caption: "Urania's Mirror · plate 26 · Piscis Australis"
+    },
+    Sco: {
+      src: "assets/images/constellations/scorpius.jpg",
+      alt: "An 1824 engraving of Scorpius as a large scorpion.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Scorpio.jpg",
+      caption: "Urania's Mirror · plate 23 · Scorpius"
+    },
+    Boo: {
+      src: "assets/images/constellations/bootes.jpg",
+      alt: "An 1824 engraving of Boötes as a man holding two hunting dogs.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Bootes,_Canes_Venatici,_Coma_Berenices,_and_Quadrans_Muralis.jpg",
+      caption: "Urania's Mirror · plate 10 · Boötes and neighboring figures"
+    },
+    Car: {
+      src: "assets/images/constellations/carina.jpg",
+      alt: "An 1824 engraving of Argo Navis, the ship later divided into Carina, Puppis, and Vela.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Noctua,_Corvus,_Crater,_Sextans_Urani%C3%A6,_Hydra,_Felis,_Lupus,_Centaurus,_Antlia_Pneumatica,_Argo_Navis,_and_Pyxis_Nautica.jpg",
+      caption: "Urania's Mirror · plate 32 · Argo Navis"
+    },
+    CMa: {
+      src: "assets/images/constellations/canis-major.jpg",
+      alt: "An 1824 engraving of Canis Major as a dog beside Lepus, the hare.",
+      source: "https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Canis_Major,_Lepus,_Columba_Noachi_%26_Cela_Sculptoris.jpg",
+      caption: "Urania's Mirror · plate 30 · Canis Major"
+    }
+  };
   var greekLetters = {
     alf: "α", bet: "β", gam: "γ", dlt: "δ", eps: "ε", zet: "ζ",
     eta: "η", tht: "θ", iot: "ι", kap: "κ", lam: "λ", mu: "μ",
@@ -40,6 +96,10 @@
   var kind = document.getElementById("record-kind");
   var recordList = document.getElementById("record-list");
   var openButton = document.getElementById("open-in-library");
+  var historicalImageLink = document.getElementById("historical-art-link");
+  var historicalImage = document.getElementById("historical-art");
+  var historicalCaption = document.getElementById("historical-plate-caption");
+  var historicalSource = document.getElementById("historical-plate-source");
   var currentRegion = null;
 
   function esc(value) {
@@ -181,9 +241,9 @@
       }
     });
 
-    document.getElementById("chart-title").textContent = region.name + " star pattern, J2000.0";
+    document.getElementById("chart-title").textContent = region.name + " modern star pattern, J2000.0";
     document.getElementById("chart-description").textContent =
-      "Stars plotted using Sky and Telescope J2000.0 right ascension and declination. Line pattern follows its modern western sky-culture chart.";
+      "Stars plotted using Sky and Telescope J2000.0 right ascension and declination. The historical figure is shown separately and is not geometrically registered to this chart.";
   }
 
   function selectRegion(regionId) {
@@ -192,6 +252,12 @@
 
     currentRegion = region;
     drawChart(region);
+    var plate = historicalPlates[region.latin];
+    historicalImageLink.href = plate.src;
+    historicalImage.src = plate.src;
+    historicalImage.alt = plate.alt;
+    historicalCaption.textContent = plate.caption;
+    historicalSource.href = plate.source;
     label.innerHTML = "<span>J2000.0 STAR POSITIONS</span><strong>" + esc(region.name) + "</strong>";
     kind.textContent = "IAU SKY REGION · " + esc(region.latin);
     title.textContent = region.name;
@@ -199,7 +265,7 @@
     var regionRecord = recordById(region.recordIds[0]);
     var items = regionRecords(region);
     summary.textContent = region.id === "orion"
-      ? "A recognizable modern Western star pattern plotted from J2000.0 coordinates. Its visible stars lie at different distances and are not one physical group."
+      ? "Orion's modern star positions are shown beside Sidney Hall's historical figure. The visible stars lie at different distances and are not one physical group."
       : (regionRecord ? regionRecord.summary : "Existing Library records for this sky region are listed below.");
 
     recordList.innerHTML = items.map(function (record) {

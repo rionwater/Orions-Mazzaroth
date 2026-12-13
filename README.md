@@ -9,4 +9,9 @@ Nothing needs installing or an internet connection.
 The live site is also available through GitHub Pages:
 https://rionwater.github.io/Orions-Mazzaroth/
 
+The Starter Star Map is at `star-map.html`. It lists the constellation regions
+currently represented by Library records and links into the corresponding
+articles. Its chart is stylized: it does not provide coordinates or navigation
+data.
+
 See `PROJECT_VISION.md` for the full brief.

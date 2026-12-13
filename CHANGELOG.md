@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased: Sourced star map and creator page
+- Replaced manually placed constellation diagrams with charts plotted from J2000.0 coordinates.
+- Added attribution for the Sky & Telescope line-pattern dataset and its CC BY-SA 2.0 licence.
+- Added a public creator page and metadata for Ryan Candish, Ryan Water, and Rhyn Canvas.
+- Added a sitemap and crawler instructions for the public static pages.
+
 ## Unreleased: Starter Star Map
 - Added an offline, interactive Star Map with a starter constellation index.
 - Added links from the welcome screen and the Library.

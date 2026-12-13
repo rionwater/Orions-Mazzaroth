@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Star Map sources · The Library of the Human Cosmos</title>
+  <link rel="icon" href="intro/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">The Library of the Human Cosmos</div>
+    <nav class="topbar-links" aria-label="Primary">
+      <a class="intro-link" href="library.html">Library</a>
+      <a class="intro-link" href="star-map.html">Star Map</a>
+      <a class="intro-link" href="about.html">About</a>
+    </nav>
+  </header>
+  <main class="article">
+    <p class="kind">DATA ATTRIBUTION</p>
+    <h1>Star Map sources</h1>
+    <p>
+      The Star Map adapts Sky &amp; Telescope's 2014 constellation coordinate
+      and line data, distributed in the Stellarium Modern (Sky &amp; Telescope)
+      sky culture. The source supplies J2000.0 right ascension, north-polar
+      distance, visual magnitude, and the line sequence used for each pattern.
+    </p>
+    <p>
+      The starter subset covers nine constellations. North-polar distance was
+      converted to declination; positions are plotted in a gnomonic projection.
+      The Sky &amp; Telescope modern Western line convention is one atlas
+      interpretation, not the IAU boundaries or a universal constellation
+      figure. The source notes that a few line points are deliberately near a
+      star rather than exactly at its position.
+    </p>
+    <h2>Attribution and licence</h2>
+    <p>
+      Source: Sky &amp; Telescope, <cite>SnT_constellations.txt</cite>, current
+      as of 2014, via Stellarium Modern (Sky &amp; Telescope). Sky-culture
+      contributors: Paul Krizak and Jonathan E. Piskor, extended by G. Zotti.
+      The source dataset is licensed under
+      <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.
+      The adapted subset in <code>data/star-map.js</code> is offered under the
+      same licence.
+    </p>
+    <ul>
+      <li><a href="https://github.com/Stellarium/stellarium/blob/de229965ce1951bb35fc5c73a210541e49648b91/skycultures/modern_st/SnT_constellations.txt">Original coordinate and line data</a></li>
+      <li><a href="https://github.com/Stellarium/stellarium/blob/de229965ce1951bb35fc5c73a210541e49648b91/skycultures/modern_st/description.md">Sky-culture description, contributors, and licence details</a></li>
+    </ul>
+    <p><a href="star-map.html">Return to the Star Map</a></p>
+  </main>
+</body>
+</html>

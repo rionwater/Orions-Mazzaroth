@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rionwater.github.io/Orions-Mazzaroth/sitemap.xml

@@ -11,7 +11,11 @@ https://rionwater.github.io/Orions-Mazzaroth/
 
 The Starter Star Map is at `star-map.html`. It lists the constellation regions
 currently represented by Library records and links into the corresponding
-articles. Its chart is stylized: it does not provide coordinates or navigation
-data.
+articles. Its starter positions and line patterns are sourced and attributed in
+`SOURCES.md`; the diagrams are not for navigation.
+
+Creator information and name variants are on `about.html`; `sitemap.xml` and
+`robots.txt` help crawlers discover the static pages. Search engines may take
+time to crawl new pages, and indexing or result placement is not guaranteed.
 
 See `PROJECT_VISION.md` for the full brief.

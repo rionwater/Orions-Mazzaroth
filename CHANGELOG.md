@@ -7,3 +7,6 @@
 ## Stage 2 (started): Astronomy and text records
 - Added data/astronomy.js with four records: Orion (draft), Pleiades, Regulus, and The Art of War. These replace the sample records.
 - Each record carries a status and lists its sources. Where a source is only a lead, it's marked as one.
+
+## Stage 2: Orion update
+- Revised the Orion constellation record and added Betelgeuse and Rigel records. Distances are ranges with their sources. Catalogue checks are still pending.

@@ -10,3 +10,6 @@
 
 ## Stage 2: Orion update
 - Revised the Orion constellation record and added Betelgeuse and Rigel records. Distances are ranges with their sources. Catalogue checks are still pending.
+
+## Stage 2: Astronomy records consolidated
+- Merged the Orion update into data/astronomy.js, so all astronomy records are in one file. Removed data/orion.js.

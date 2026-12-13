@@ -5,6 +5,7 @@
 - Added library.html as the Great Hall while preserving the existing Library files.
 - Linked the welcome page to the Library and added a return link in the Library header.
 - Updated the README to explain local and live entry points.
+- Used explicit index.html paths so the offline links work under file://.
 
 ## Stage 1: Static Great Hall shell
 - Added index.html, CSS, JavaScript, and sample data (4 sample entries across 12 houses).

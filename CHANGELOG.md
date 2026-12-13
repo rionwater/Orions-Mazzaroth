@@ -3,7 +3,7 @@
 ## Unreleased: Starter Star Map
 - Added an offline, interactive Star Map with a starter constellation index.
 - Added links from the welcome screen and the Library.
-- Kept the chart explicitly stylized and separate from astronomical coordinates.
+- Replaced generic generated shapes with recognizable star patterns for the starter regions.
 
 ## Unreleased: Intro-first navigation
 - Added an intro-first front door at index.html.

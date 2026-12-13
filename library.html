@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Library of the Human Cosmos</title>
+<link rel="icon" href="intro/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="title">The Library of the Human Cosmos</div>
+  <div class="topbar-links">
+    <a class="intro-link" href="intro/">Welcome screen</a>
+    <div class="status" id="status"></div>
+  </div>
+</header>
+<nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="Search the library" autocomplete="off">
+  <form id="command-form" class="command">
+    <label for="command">&gt;</label>
+    <input id="command" type="text" placeholder="look, go to astronomy, open orion, back, help" autocomplete="off">
+  </form>
+</div>
+<div class="layout">
+  <aside class="houses" id="houses" aria-label="Knowledge houses"></aside>
+  <main class="article" id="article" aria-live="polite"></main>
+  <aside class="related" id="related" aria-label="Related subjects"></aside>
+</div>
+<div class="messages" id="messages"></div>
+<script src="data/sample.js"></script>
+<script src="data/astronomy.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -339,6 +339,16 @@ input:focus-visible {
   font-weight: 400;
 }
 
+.library-link {
+  min-width: 220px;
+  margin-right: 18px;
+  text-decoration: none;
+}
+
+.home-content > .text-button {
+  vertical-align: middle;
+}
+
 .microcopy {
   margin: 19px 0 0;
   color: #777b91;

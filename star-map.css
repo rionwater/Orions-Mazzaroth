@@ -242,6 +242,16 @@ h1 {
   filter: drop-shadow(0 0 9px rgb(185 199 255 / 85%);
 }
 
+.chart-star-label {
+  fill: rgb(221 225 241 / 82%);
+  font-family: var(--mono);
+  font-size: 10px;
+  paint-order: stroke;
+  stroke: rgb(8 11 24 / 90%);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
 .chart-label {
   position: absolute;
   right: 18px;

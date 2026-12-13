@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased: Starter Star Map
+- Added an offline, interactive Star Map with a starter constellation index.
+- Added links from the welcome screen and the Library.
+- Kept the chart explicitly stylized and separate from astronomical coordinates.
+
 ## Unreleased: Intro-first navigation
 - Added an intro-first front door at index.html.
 - Added library.html as the Great Hall while preserving the existing Library files.

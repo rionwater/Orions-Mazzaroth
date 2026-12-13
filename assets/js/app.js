@@ -179,4 +179,14 @@
   els.status.textContent = "Local · no internet or AI needed";
   render();
   note(HELP);
+
+  var initialRecord = new URLSearchParams(window.location.search).get("record");
+  if (initialRecord) {
+    var requestedRecord = recordById(initialRecord);
+    if (requestedRecord) {
+      go({ type: "record", id: requestedRecord.id }, false);
+    } else {
+      note("The library has no record with ID “" + initialRecord + "”.");
+    }
+  }
 })();

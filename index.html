@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080b18">
+    <meta
+      name="description"
+      content="A quiet corner of the cosmos. Begin your journey through Orion's Mazzaroth."
+    >
+    <title>Orion's Mazzaroth</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <div class="stars stars--far"></div>
+      <div class="stars stars--near"></div>
+      <div class="nebula"></div>
+    </div>
+
+    <main class="shell">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Orion's Mazzaroth home">
+          <span class="wordmark__sigil" aria-hidden="true">✳</span>
+          <span>ORION'S <span class="wordmark__light">MAZZAROTH</span></span>
+        </a>
+        <span class="topbar__status"><span class="status-dot"></span> SYSTEM ONLINE</span>
+      </header>
+
+      <section class="screen screen--active" id="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-layout">
+          <div class="orbit" aria-hidden="true">
+            <div class="orbit__ring orbit__ring--one"></div>
+            <div class="orbit__ring orbit__ring--two"></div>
+            <div class="orbit__ring orbit__ring--three"></div>
+            <div class="orbit__planet"></div>
+            <span class="orbit__star orbit__star--one">✦</span>
+            <span class="orbit__star orbit__star--two">✧</span>
+            <span class="orbit__star orbit__star--three">✦</span>
+          </div>
+
+          <div class="welcome-copy">
+            <p class="eyebrow"><span class="eyebrow__line"></span> A PERSONAL UNIVERSE</p>
+            <h1 id="welcome-title">The stars are<br><span>in alignment.</span></h1>
+            <p class="intro">
+              A new constellation is waiting to be drawn. Step inside and make
+              this little corner of the cosmos yours.
+            </p>
+            <button class="button button--primary" id="begin-button" type="button">
+              <span>Begin your journey</span>
+              <span class="button__arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="microcopy">NO ACCOUNT NEEDED <span>·</span> JUST YOU</p>
+          </div>
+        </div>
+        <div class="screen-index"><span>01</span> / 03</div>
+      </section>
+
+      <section class="screen screen--hidden" id="name-screen" aria-labelledby="name-title" inert>
+        <div class="form-layout">
+          <div class="form-orbit" aria-hidden="true">
+            <span class="form-orbit__glyph">✳</span>
+            <span class="form-orbit__caption">YOUR STORY<br>STARTS HERE</span>
+          </div>
+          <div class="form-copy">
+            <p class="eyebrow"><span class="eyebrow__line"></span> IDENTIFY YOURSELF</p>
+            <h2 id="name-title">What should<br>we <span>call you?</span></h2>
+            <p class="intro">No passwords. No profiles. Just a name to welcome you by.</p>
+            <form id="name-form" novalidate>
+              <label for="visitor-name">Enter name:</label>
+              <div class="input-wrap">
+                <input
+                  id="visitor-name"
+                  name="name"
+                  type="text"
+                  placeholder="Your name"
+                  autocomplete="given-name"
+                  maxlength="32"
+                  required
+                >
+                <span class="input-wrap__cursor" aria-hidden="true"></span>
+              </div>
+              <p class="form-error" id="name-error" aria-live="polite"></p>
+              <button class="button button--primary" type="submit">
+                <span>Enter the universe</span>
+                <span class="button__arrow" aria-hidden="true">↗</span>
+              </button>
+            </form>
+            <button class="text-button" id="back-button" type="button">← Back to the beginning</button>
+          </div>
+        </div>
+        <div class="screen-index"><span>02</span> / 03</div>
+      </section>
+
+      <section class="screen screen--hidden" id="home-screen" aria-labelledby="home-title" inert>
+        <div class="home-content">
+          <p class="eyebrow"><span class="eyebrow__line"></span> YOUR UNIVERSE AWAITS</p>
+          <h2 id="home-title">Welcome in, <span id="visitor-greeting"></span>.</h2>
+          <p class="intro">This is your place among the stars. The next chapter is yours to shape.</p>
+          <div class="destination-grid" aria-label="Future destinations">
+            <article class="destination-card">
+              <span class="destination-card__number">01 / SOON</span>
+              <span class="destination-card__icon" aria-hidden="true">✧</span>
+              <h3>The Star Map</h3>
+              <p>Find your bearings in the universe.</p>
+            </article>
+            <article class="destination-card">
+              <span class="destination-card__number">02 / SOON</span>
+              <span class="destination-card__icon" aria-hidden="true">⌁</span>
+              <h3>The Archive</h3>
+              <p>Stories, ideas, and things worth keeping.</p>
+            </article>
+            <article class="destination-card">
+              <span class="destination-card__number">03 / SOON</span>
+              <span class="destination-card__icon" aria-hidden="true">◌</span>
+              <h3>New Horizons</h3>
+              <p>There is always somewhere else to go.</p>
+            </article>
+          </div>
+          <button class="text-button" id="change-name-button" type="button">Not your name? Start again →</button>
+        </div>
+        <div class="screen-index"><span>03</span> / 03</div>
+      </section>
+
+      <footer class="footer">
+        <span>MADE OF STARDUST <span class="footer__sparkle">✦</span></span>
+        <span>EST. UNDER THE SAME SKY</span>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -143,5 +143,80 @@ window.LIBRARY_DATA.records = [
       "Pending: a primary edition or scholarly study of the slips, with page or slip numbers."
     ],
     related: ["AST-ORI"]
+  },
+  {
+    id: "AST-SIR",
+    house: "astronomy",
+    other_houses: ["myth", "history"],
+    kind: "Star (binary system)",
+    title: "Sirius",
+    aliases: ["sirius", "dog star", "alpha canis majoris", "α canis majoris"],
+    status: "partly verified",
+    evidence: "well-supported finding for structure and distance; cultural claims need primary sources",
+    summary: "The brightest star in the night sky, a close binary of a main-sequence star and a white dwarf.",
+    body: [
+      "Structure: Sirius is a binary. Sirius A is a main-sequence star of spectral type A1 V. Sirius B is a faint white dwarf of type DA2. To the naked eye it looks like one star.",
+      "Orbit: the two stars orbit each other about every 50 years. Their separation varies between about 8 and 31 astronomical units.",
+      "Distance: about 8.6 light-years, making it one of the nearest star systems to the Sun.",
+      "Mass of the companion: NASA's Hubble measurements of the white dwarf's gravitational redshift give a mass for Sirius B of about 98 per cent of the Sun's.",
+      "Cultural association, not physical: the name 'Dog Star' comes from its place in Canis Major. Some accounts link its heliacal rising to the Nile flood in ancient Egypt. That link is recorded as a claim to be checked against primary sources, not as fact."
+    ],
+    sources: [
+      "NASA, 'The Dog Star, Sirius, and its Tiny Companion' (science.nasa.gov). Used for the 8.6 light-year distance and the Sirius A and B description.",
+      "NASA, 'Astronomers Use Hubble to Weigh Dog Star's Companion' (science.nasa.gov). Used for the mass of Sirius B.",
+      "arXiv:1703.10625, 'The Sirius Binary System' (astrometry paper). Used for the orbit and binary parameters. Check the authors and year before citing.",
+      "Lead only: Wikipedia, 'Sirius'. Used for the orbital separation range and the Nile connection. Replace with primary sources."
+    ],
+    related: ["AST-ORI"]
+  },
+  {
+    id: "AST-VEG",
+    house: "astronomy",
+    other_houses: ["myth"],
+    kind: "Star (rapid rotator)",
+    title: "Vega",
+    aliases: ["vega", "alpha lyrae", "α lyrae", "alpha lyr"],
+    status: "partly verified",
+    evidence: "well-supported finding for distance and rotation; the pole-on model is a proposal supported by interferometry",
+    summary: "The brightest star in Lyra. It rotates rapidly, and interferometry shows its equator is much cooler than its poles.",
+    body: [
+      "Distance: about 25 light-years, one of the more luminous stars near the Sun.",
+      "Rotation: Vega rotates in roughly 16 hours, which is very fast for a star of its kind. The rapid spin makes the star oblate.",
+      "Temperature: interferometry with the CHARA Array found that the equator is much cooler than the poles, by about 2,300 kelvin from pole to equator. This supports a model proposed by Richard Gray in which Vega's rotational pole points towards Earth. The model is an interpretation of the measurements, not a direct observation of the pole.",
+      "Dust: Vega has a dusty debris disk. The interferometry result suggests the disk is much less lit by the star than would otherwise be expected.",
+      "Cultural association: Vega has been a pole star in the past. It was the northern pole star around 12,000 BC and will be again around the year 13,727. Other traditions that name it are recorded separately."
+    ],
+    sources: [
+      "NOIRLab, science release noao0603 on Vega and the CHARA Array (noirlab.edu). Used for the temperature difference and the pole-on model.",
+      "Lead only: Wikipedia, 'Vega'. Used for the distance, rotation period and pole-star dates. Replace with a catalogue such as SIMBAD for the parallax and rotation values.",
+      "Pending: the primary paper behind the pole-on model (Richard O. Gray), with its citation."
+    ],
+    related: ["AST-ORI"]
+  },
+  {
+    id: "AST-FOM",
+    house: "astronomy",
+    other_houses: [],
+    kind: "Star (debris disk)",
+    title: "Fomalhaut",
+    aliases: ["fomalhaut", "alpha piscis austrini", "α piscis austrini"],
+    status: "partly verified",
+    evidence: "well-supported finding for distance and the debris ring; the planet is a suspected, unconfirmed hypothesis",
+    summary: "The brightest star in Piscis Austrinus, surrounded by a large debris ring that may be shaped by an unseen planet.",
+    body: [
+      "Designation: Alpha Piscis Austrini, the brightest star in the southern constellation Piscis Austrinus.",
+      "Distance: about 25 light-years, or 7.7 parsecs.",
+      "Debris ring: Hubble imaged a dust ring about 280 astronomical units across, with its centre about 15 AU from the star. Infrared observations from Spitzer and ALMA show the dust is made from comets that graze past and collide.",
+      "Suspected planet: astronomers believe an unseen planet on an elliptical orbit may be reshaping the ring. It is suspected to lie between about 50 and 70 AU from the star. This is a hypothesis, not a confirmed planet, and is recorded as such.",
+      "Classification: Fomalhaut is a Vega-like star, one that emits excess infrared radiation because of a circumstellar disk."
+    ],
+    sources: [
+      "NASA Hubble, 'Debris Ring Around Star Fomalhaut (HD 216956)' (science.nasa.gov). Used for the distance and designation.",
+      "NASA, 'Elusive Planet Reshapes a Ring Around Neighboring Star' (science.nasa.gov). Used for the ring size, its distance from the star and the suspected planet.",
+      "ESO, 'ALMA Explores Fomalhaut's Debris Disc' (eso.org). Used for the comet origin of the dust.",
+      "NASA Spitzer, 'Fomalhaut' (spitzer.caltech.edu). Used for the first infrared images of the dust disc.",
+      "Lead only: Wikipedia, 'Fomalhaut'. Used for the Bayer designation and the Vega-like classification."
+    ],
+    related: ["AST-ORI"]
   }
 ];

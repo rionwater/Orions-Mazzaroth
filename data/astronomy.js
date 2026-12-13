@@ -218,5 +218,194 @@ window.LIBRARY_DATA.records = [
       "Lead only: Wikipedia, 'Fomalhaut'. Used for the Bayer designation and the Vega-like classification."
     ],
     related: ["AST-ORI"]
+  },
+  {
+    id: "AST-ANT",
+    house: "astronomy",
+    other_houses: ["myth"],
+    kind: "Star (red supergiant, binary)",
+    title: "Antares",
+    aliases: ["antares", "alpha scorpii", "α scorpii", "heart of the scorpion", "rival of mars"],
+    status: "partly verified",
+    evidence: "classification and companion agree across sources; distance range is wide (about 500 to 604 light-years); primary catalogue check pending",
+    summary: "A red supergiant in Scorpius, marking the heart of the Scorpion, with a hot companion star.",
+    body: [
+      "Classification: Antares A is a red supergiant of spectral type M1.5 Iab-Ib. It is one of the largest stars visible to the naked eye.",
+      "Companion: Antares B is a smaller, hotter main-sequence star of about magnitude 5.5. Its glow was hidden by the brilliance of Antares A until telescopes were good enough to separate them.",
+      "Size and output: estimates put its radius at roughly 600 to 800 times the Sun's. Its visible light is about 10,000 times the Sun's.",
+      "Distance: about 550 light-years is the common figure. Other sources give about 500 and about 604. Parallax errors are large for a star this size, so the range is recorded rather than one number.",
+      "Name: the traditional name is usually read as 'rival to Ares', from its reddish colour, which resembles Mars. This is an etymological claim and needs a check against a primary Greek source.",
+      "Future: the star is near the end of its life and is expected to end as a supernova, within about a million years. This is a projection, not an event."
+    ],
+    sources: [
+      "Lead only: Wikipedia, 'Antares'. Used for the classification, companion star and designations.",
+      "Sky & Telescope, 'Meet Antares, the star that is not Mars' (skyandtelescope.org). Used for the radius and luminosity.",
+      "NASA, Hubble and AAO image caption of Antares (science.nasa.gov). Used for the approximate 500 light-year distance and size comparison.",
+      "Space.com, 'Antares: Red Star at the End of Its Life' (space.com). Used for the 604 light-year figure, recorded as a conflict.",
+      "To add: a primary distance from the Gaia or Hipparcos entry in SIMBAD."
+    ],
+    related: ["AST-BET", "AST-REG"]
+  },
+  {
+    id: "AST-ALD",
+    house: "astronomy",
+    other_houses: ["myth", "history"],
+    kind: "Star (red giant)",
+    title: "Aldebaran",
+    aliases: ["aldebaran", "alpha tauri", "α tauri", "the follower", "eye of taurus"],
+    status: "partly verified",
+    evidence: "physical values agree across sources; distance between 65 and 69 light-years; the Hyades is a separate, more distant cluster; the planet and new-year claims are leads only",
+    summary: "The orange red giant at the eye of Taurus. It lies in the line of sight of the Hyades but is much closer and is not part of that cluster.",
+    body: [
+      "Name: the name is Arabic and is usually read as 'the follower', because it trails the Pleiades across the sky.",
+      "Classification: a red giant of spectral type K5 III, with a surface temperature of about 3,900 K.",
+      "Size and output: about 44 times the Sun's radius, and several hundred times as luminous.",
+      "Position: it sits along the same line of sight as the Hyades cluster. Sources put Aldebaran at about 65 light-years and the Hyades at about 150 light-years.",
+      "Distance conflict: one Wikipedia parallax value gives about 69 light-years. The range of 65 to 69 is recorded here, not a single figure.",
+      "Companions: the faint stars named Alpha Tauri B to F are line-of-sight companions. Alpha Tauri C and D are a separate physical pair. Recorded as a lead, pending a catalogue check.",
+      "Claimed planet: a giant planet, Aldebaran b, was reported in 2015. Recorded as a report only; it has not been checked here.",
+      "Calendar claim: one source says its rising marked the start of the Babylonian new year. Lead only; needs a primary history source."
+    ],
+    sources: [
+      "Lead only: Wikipedia, 'Aldebaran'. Used for the spectral type, radius and parallax distance.",
+      "Star Walk, 'Red Giant Star Aldebaran: The Follower of the Pleiades in Taurus' (starwalk.space). Used for the Pleiades naming and the position in front of the Hyades.",
+      "NinePlanets, 'Aldebaran (α Tauri)' (nineplanets.org). Used for the Hyades distance. The new-year claim is lead only.",
+      "Constellation Guide, 'Aldebaran' (constellation-guide.com). Used for the Alpha Tauri C and D pair.",
+      "Star Facts, 'Aldebaran' (star-facts.com). Used for the 2015 planet report. Lead only."
+    ],
+    related: ["AST-ARC", "AST-PLE"]
+  },
+  {
+    id: "AST-ARC",
+    house: "astronomy",
+    other_houses: ["myth"],
+    kind: "Star (red giant)",
+    title: "Arcturus",
+    aliases: ["arcturus", "alpha bootis", "alpha boötis", "α boötis", "alpha boo", "guardian of the bear"],
+    status: "partly verified",
+    evidence: "distance is well measured (about 36.7 light-years); age is a range; name meanings are leads only",
+    summary: "The brightest star in Boötes and a nearby red giant, about 37 light-years away.",
+    body: [
+      "Distance: about 36.7 light-years. The parallax gives a margin of roughly 0.2 light-years.",
+      "Classification: a red giant of spectral type K1.5 III. It has used up the hydrogen in its core and has left the main sequence.",
+      "Motion: at about 2 arcseconds a year, it has one of the largest proper motions of any bright star. Only Alpha Centauri is faster among first-magnitude stars.",
+      "Neighbour: Muphrid (Eta Boötis) lies about 3.3 light-years away.",
+      "Age: estimates run from about 6 to 8.5 billion years. The figure most often quoted is about 7.1 billion.",
+      "Naming: Johann Bayer assigned the alpha designation in 1603. The Greek name is older. Meanings such as 'guardian of the north' appear in some sources and need a primary check.",
+      "Sky position: Arcturus forms one corner of the Spring Triangle asterism."
+    ],
+    sources: [
+      "Lead only: Wikipedia, 'Arcturus'. Used for the classification, age and naming history.",
+      "Star Facts, 'Arcturus, Alpha Boötis' (star-facts.com). Used for the parallax, its margin of error and the proper motion comparison.",
+      "Chabot Space and Science Center / NOVA, 'Arcturus' (chview.nova.org). Used for the 36.7 light-year distance and Muphrid as the neighbour.",
+      "Handwiki, 'Astronomy: Arcturus'. Used for the Bayer year. Lead only for the name meaning.",
+      "EarthSky, 'Bright orange Arcturus' (earthsky.org). Used for the distance check against an earlier World's Fair estimate."
+    ],
+    related: ["AST-ALD", "AST-VEG"]
+  },
+  {
+    id: "AST-CAN",
+    house: "astronomy",
+    other_houses: ["history"],
+    kind: "Star (bright giant)",
+    title: "Canopus",
+    aliases: ["canopus", "alpha carinae", "α carinae", "alpha car", "hr 2326"],
+    status: "partly verified",
+    evidence: "the Hipparcos distance is the main value; older estimates ranged very widely; luminosity depends on the distance used; classification is disputed",
+    summary: "The second-brightest star in the night sky, a bright giant in Carina whose distance was uncertain until the Hipparcos mission.",
+    body: [
+      "Brightness: an apparent magnitude of about -0.7. Only Sirius appears brighter from Earth.",
+      "Distance: about 310 light-years, from the Hipparcos parallax reduced in 2007 (about 10.4 milliarcseconds).",
+      "Why the distance was uncertain: before Hipparcos, estimates ranged from about 96 light-years to about 1,200 light-years. Its high luminosity for its type made the distance hard to fix.",
+      "Classification: a bright giant of spectral type F0 II or F0 Ib. Older sources call it a supergiant; recent sources prefer bright giant. Recorded as a dispute, not a settled label.",
+      "Output: about 13,600 to 15,100 times the Sun's luminosity, depending on the source. It is the most intrinsically bright star within roughly 700 light-years.",
+      "Close pass: a model projects that it came within about 172 light-years of the Sun about 3.1 million years ago.",
+      "Navigation: one source says it is among the principal stars used for spacecraft navigation. Recorded as a lead; the mission documents should be checked."
+    ],
+    sources: [
+      "Lead only: Wikipedia, 'Canopus' and its talk page. Used for the designation and classification.",
+      "Star Facts, 'Canopus, Alpha Carinae' (star-facts.com). Used for the 2007 Hipparcos reduction and the pre-Hipparcos range.",
+      "Go-Astronomy, 'Canopus' (go-astronomy.com). Used for the HR 2326 and HD 45348 designations and the distance source.",
+      "The Planets, 'Canopus Star' (theplanets.org). Used for the luminosity figure and the close approach.",
+      "David Darling Encyclopedia, 'Canopus (Alpha Carinae)' (daviddarling.info). Used for the F0 Ib type and the navigation note."
+    ],
+    related: ["AST-SIR", "AST-ARC"]
+  },
+  {
+    id: "AST-BLX",
+    house: "astronomy",
+    other_houses: ["myth"],
+    kind: "Star (blue giant)",
+    title: "Bellatrix",
+    aliases: ["bellatrix", "gamma orionis", "γ orionis", "gamma ori", "female warrior"],
+    status: "partly verified",
+    evidence: "distance agrees across sources to within about 5 light-years; classification is disputed; left and right placement in Orion differs between sources",
+    summary: "One of Orion's two shoulder stars: a hot blue giant about 250 light-years away.",
+    body: [
+      "Name: the traditional name is Latin, meaning 'female warrior'. In medieval times the name was carried by the golden star Capella, according to one account.",
+      "Brightness: about magnitude 1.6, the third-brightest star in Orion after Rigel and Betelgeuse.",
+      "Distance: about 250 light-years, with an uncertainty of about 10 light-years from the Hipparcos parallax.",
+      "Type: a blue giant of about 7.7 solar masses. Analysis of its spectrum suggests it may really be a main-sequence B2 star, not the giant its type implies. Recorded as a dispute.",
+      "Position: it lies about 5 degrees west of Betelgeuse. Sources disagree on whether it is Orion's left or right shoulder, so no side is fixed here."
+    ],
+    sources: [
+      "Lead only: Wikipedia, 'Bellatrix'. Used for the 250 light-year distance, mass, name meaning and the B2 note.",
+      "EarthSky, 'Bellatrix is Orion's 3rd-brightest star' (earthsky.org). Used for the magnitude and the Capella naming account, which cites Jim Kaler.",
+      "EarthSky, 'Brightest stars in Orion' (earthsky.org). Used for the 245 light-year distance check.",
+      "NOIRLab, 'Orion' (noirlab.edu). Used for the Gamma Orionis designation and the brightness ranking."
+    ],
+    related: ["AST-BET", "AST-RIG"]
+  },
+  {
+    id: "AST-SAI",
+    house: "astronomy",
+    other_houses: ["myth"],
+    kind: "Star (blue supergiant)",
+    title: "Saiph",
+    aliases: ["saiph", "kappa orionis", "κ orionis", "kappa ori", "sword of the giant"],
+    status: "draft",
+    evidence: "two sources agree on about 720 light-years; the Wikipedia table value could not be read in the search result; which foot it marks differs by source",
+    summary: "A blue supergiant that marks one of Orion's feet, about 720 light-years away and fainter than its near twin Rigel.",
+    body: [
+      "Designation: Kappa Orionis under Bayer's system. The name is commonly translated as 'the sword of the giant'; the translation needs a primary check.",
+      "Type: a blue supergiant of about magnitude 2.1.",
+      "Distance: about 720 light-years, from the two sources checked. Wikipedia says it is at a similar distance and size to Rigel.",
+      "Appearance: it looks much fainter than Rigel, despite the similar distance and size.",
+      "Position: one of the stars marking Orion's feet. Sources disagree on whether it is the right or the left foot, so the side is not fixed here."
+    ],
+    sources: [
+      "NOIRLab, 'Orion' (noirlab.edu). Used for the Kappa Orionis designation and the name meaning.",
+      "EarthSky, 'Orion the Hunter most recognizable' (earthsky.org). Used for the magnitude and the 720 light-year distance.",
+      "SDSS Voyages, distance table for the seven Orion stars (voyages.sdss.org). Used for the 720 light-year distance.",
+      "Lead only: Wikipedia, 'Orion (constellation)'. Used for the comparison with Rigel and the foot position."
+    ],
+    related: ["AST-RIG", "AST-BET"]
+  },
+  {
+    id: "AST-MIN",
+    house: "astronomy",
+    other_houses: ["myth"],
+    kind: "Star (multiple system, eclipsing binary)",
+    title: "Mintaka",
+    aliases: ["mintaka", "delta orionis", "δ orionis", "delta ori", "the belt"],
+    status: "draft",
+    evidence: "magnitude and distance vary by source; the eclipsing binary and mass claims need a primary check",
+    summary: "The westernmost star of Orion's Belt, a multiple system that includes an eclipsing pair.",
+    body: [
+      "Name: the name is Arabic and means 'the belt'. Older cultures sometimes treated the three belt stars as a small constellation of their own.",
+      "Position: the westernmost and northernmost of the three belt stars, though it is the faintest of the three.",
+      "Brightness: about magnitude 2.2 to 2.4, depending on the source.",
+      "Distance: sources range from about 900 to about 1,200 light-years. One Wikipedia figure is higher. The range is recorded rather than a single value.",
+      "Structure: Wikipedia describes it as an eclipsing binary, in which one star passes in front of the other and dims the light. Star Walk describes it as a multiple system with a total mass of about 24 Suns. Both claims need a primary check.",
+      "Belt context: a source estimates the combined output of the belt stars at more than 200,000 Suns. That figure is for the group, not for Mintaka alone."
+    ],
+    sources: [
+      "Lead only: Wikipedia, 'Orion (constellation)' and 'Mintaka'. Used for the name, position and eclipsing binary claim.",
+      "Star Walk, 'Guide to Orion the Hunter' (starwalk.space). Used for the 1,200 light-year figure, the magnitude and the multiple-system note.",
+      "SDSS Voyages, distance table for the seven Orion stars (voyages.sdss.org). Used for the 916 light-year figure.",
+      "NOIRLab, 'Orion' (noirlab.edu). Used for the Delta Orionis designation and the name meaning.",
+      "Yahoo News, 'The stars of Orion's belt are 200,000 times brighter than our sun' (yahoo.com). Used for the belt distance range and the luminosity estimate. Lead only."
+    ],
+    related: ["AST-ORI", "AST-BET"]
   }
 ];

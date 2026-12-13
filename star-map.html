@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080b18">
+  <meta name="author" content="Ryan Candish">
+  <meta name="description" content="An offline constellation map by Ryan Candish, also known as Ryan Water and Rhyn Canvas.">
+  <link rel="canonical" href="https://rionwater.github.io/Orions-Mazzaroth/star-map.html">
   <title>The Star Map · The Library of the Human Cosmos</title>
   <link rel="icon" href="intro/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="star-map.css">
@@ -18,6 +21,7 @@
     <nav class="topbar-nav" aria-label="Primary">
       <a href="library.html">Library</a>
       <a class="active" href="star-map.html" aria-current="page">Star Map</a>
+      <a href="about.html">About</a>
     </nav>
   </header>
 
@@ -25,7 +29,7 @@
     <aside class="constellation-panel">
       <p class="eyebrow">CELESTIAL INDEX · 09 REGIONS</p>
       <h1>The Star Map</h1>
-      <p class="lede">A small index of starter constellations and the records currently in the Library.</p>
+      <p class="lede">A starter index of constellations, plotted from J2000.0 star positions.</p>
       <label for="constellation-search">Search the sky</label>
       <input id="constellation-search" type="search" placeholder="Constellation or star" autocomplete="off">
       <div id="constellation-list" class="constellation-list" aria-label="Starter constellations"></div>
@@ -36,16 +40,34 @@
         <p id="region-kind">CONSTELLATION REGION</p>
         <button id="open-in-library" type="button" disabled>Open in Library</button>
       </div>
-      <div class="chart" id="chart">
-        <svg id="star-chart" viewBox="0 0 700 520" role="img" aria-labelledby="chart-title chart-description">
-          <title id="chart-title">Stylized constellation chart</title>
-          <desc id="chart-description">A simplified recognizable asterism pattern using traditional major-star connections. It is not a coordinate map or navigation chart.</desc>
-        </svg>
-        <div class="chart-label" id="chart-label">
-        <span>ASTERISM PATTERN</span>
-          <strong>Select a region</strong>
+      <div class="visual-pair">
+        <div class="chart" id="chart">
+          <svg id="star-chart" viewBox="0 0 700 520" role="img" aria-labelledby="chart-title chart-description">
+            <title id="chart-title">Constellation chart plotted from J2000.0 positions</title>
+            <desc id="chart-description">Star positions and line connections are adapted from Sky and Telescope's modern western sky-culture data. This chart is not for navigation.</desc>
+          </svg>
+          <div class="chart-label" id="chart-label">
+            <span>J2000.0 STAR POSITIONS</span>
+            <strong>Select a region</strong>
+          </div>
         </div>
+        <figure class="historical-plate">
+          <a id="historical-art-link" class="historical-art-link" href="assets/images/constellations/orion.jpg" target="_blank" rel="noopener noreferrer">
+            <img id="historical-art" src="assets/images/constellations/orion.jpg" alt="Sidney Hall's 1824 engraving depicts Orion as a hunter with a club and lion's hide." decoding="async">
+          </a>
+          <figcaption>
+            <span id="historical-plate-caption">Urania's Mirror · plate 29 · Orion</span>
+            <a id="historical-plate-source" href="https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Orion_(best_currently_available_version_-_2014).jpg" target="_blank" rel="noopener noreferrer">Plate scan</a>
+          </figcaption>
+        </figure>
       </div>
+      <p class="source-note">
+        Position and line source: Sky &amp; Telescope's Modern sky-culture chart, current as of 2014.
+        Adapted and plotted here as a gnomonic view. Line figures are one atlas convention, not IAU boundaries;
+        some line points are intentionally near, rather than exactly on, a star. The historical engraving is
+        shown alongside, not geometrically registered to the modern chart.
+        <a href="sources.html">Source and licence details</a>.
+      </p>
       <div class="record-panel">
         <p class="record-kind" id="record-kind">STARTER REGION</p>
         <h2 id="record-title">Choose a constellation</h2>
@@ -62,6 +84,7 @@
 
   <script src="data/sample.js"></script>
   <script src="data/astronomy.js"></script>
+  <script src="data/star-map.js"></script>
   <script src="star-map.js"></script>
 </body>
 </html>

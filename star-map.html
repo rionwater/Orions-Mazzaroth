@@ -27,12 +27,12 @@
 
   <main class="star-map">
     <aside class="constellation-panel">
-      <p class="eyebrow">CELESTIAL INDEX · 09 REGIONS</p>
+      <p class="eyebrow">CELESTIAL INDEX · 88 IAU REGIONS</p>
       <h1>The Star Map</h1>
-      <p class="lede">A starter index of constellations, plotted from J2000.0 star positions.</p>
+      <p class="lede">Explore all 88 IAU constellations. Available figures are plotted from J2000.0 star positions.</p>
       <label for="constellation-search">Search the sky</label>
       <input id="constellation-search" type="search" placeholder="Constellation or star" autocomplete="off">
-      <div id="constellation-list" class="constellation-list" aria-label="Starter constellations"></div>
+      <div id="constellation-list" class="constellation-list" aria-label="IAU constellations"></div>
     </aside>
 
     <section class="sky-panel" aria-label="Selected constellation">
@@ -63,9 +63,10 @@
       </div>
       <p class="source-note">
         Position and line source: Sky &amp; Telescope's Modern sky-culture chart, current as of 2014.
-        Adapted and plotted here as a gnomonic view. Line figures are one atlas convention, not IAU boundaries;
+        Adapted and plotted here as gnomonic views, with a local fallback where needed. Line figures are one atlas convention, not IAU boundaries;
         some line points are intentionally near, rather than exactly on, a star. The historical engraving is
-        shown alongside, not geometrically registered to the modern chart.
+        shown alongside, not geometrically registered to the modern chart. The source has no plotted figure
+        for Mensa or Microscopium; both remain listed while their chart data is researched.
         <a href="sources.html">Source and licence details</a>.
       </p>
       <div class="record-panel">
@@ -84,6 +85,8 @@
 
   <script src="data/sample.js"></script>
   <script src="data/astronomy.js"></script>
+  <script src="data/knowledge.js"></script>
+  <script src="data/knowledge-volume-2.js"></script>
   <script src="data/star-map.js"></script>
   <script src="star-map.js"></script>
 </body>

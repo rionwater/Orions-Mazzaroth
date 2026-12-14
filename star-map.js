@@ -3,17 +3,56 @@
 
   var records = window.LIBRARY_DATA ? window.LIBRARY_DATA.records : [];
   var shapes = window.STAR_MAP_DATA;
+  var linkedRecords = {
+    Ori: ["AST-ORI", "AST-BET", "AST-RIG", "AST-BLX", "AST-SAI", "AST-MIN"],
+    Tau: ["AST-PLE", "AST-ALD"],
+    Leo: ["AST-REG"],
+    Lyr: ["AST-VEG"],
+    PsA: ["AST-FOM"],
+    Sco: ["AST-ANT"],
+    Boo: ["AST-ARC"],
+    Car: ["AST-CAN"],
+    CMa: ["AST-SIR"]
+  };
   var regions = [
-    { id: "orion", name: "Orion", latin: "Ori", recordIds: ["AST-ORI", "AST-BET", "AST-RIG", "AST-BLX", "AST-SAI", "AST-MIN"] },
-    { id: "taurus", name: "Taurus", latin: "Tau", recordIds: ["AST-PLE", "AST-ALD"] },
-    { id: "leo", name: "Leo", latin: "Leo", recordIds: ["AST-REG"] },
-    { id: "lyra", name: "Lyra", latin: "Lyr", recordIds: ["AST-VEG"] },
-    { id: "piscis-austrinus", name: "Piscis Austrinus", latin: "PsA", recordIds: ["AST-FOM"] },
-    { id: "scorpius", name: "Scorpius", latin: "Sco", recordIds: ["AST-ANT"] },
-    { id: "bootes", name: "Boötes", latin: "Boo", recordIds: ["AST-ARC"] },
-    { id: "carina", name: "Carina", latin: "Car", recordIds: ["AST-CAN"] },
-    { id: "canis-major", name: "Canis Major", latin: "CMa", recordIds: ["AST-SIR"] }
-  ];
+    ["Andromeda", "And"], ["Antlia", "Ant"], ["Apus", "Aps"],
+    ["Aquarius", "Aqr"], ["Aquila", "Aql"], ["Ara", "Ara"],
+    ["Aries", "Ari"], ["Auriga", "Aur"], ["Boötes", "Boo"],
+    ["Caelum", "Cae"], ["Camelopardalis", "Cam"], ["Cancer", "Cnc"],
+    ["Canes Venatici", "CVn"], ["Canis Major", "CMa"], ["Canis Minor", "CMi"],
+    ["Capricornus", "Cap"], ["Carina", "Car"], ["Cassiopeia", "Cas"],
+    ["Centaurus", "Cen"], ["Cepheus", "Cep"], ["Cetus", "Cet"],
+    ["Chamaeleon", "Cha"], ["Circinus", "Cir"], ["Columba", "Col"],
+    ["Coma Berenices", "Com"], ["Corona Australis", "CrA"],
+    ["Corona Borealis", "CrB"], ["Corvus", "Crv"], ["Crater", "Crt"],
+    ["Crux", "Cru"], ["Cygnus", "Cyg"], ["Delphinus", "Del"],
+    ["Dorado", "Dor"], ["Draco", "Dra"], ["Equuleus", "Equ"],
+    ["Eridanus", "Eri"], ["Fornax", "For"], ["Gemini", "Gem"],
+    ["Grus", "Gru"], ["Hercules", "Her"], ["Horologium", "Hor"],
+    ["Hydra", "Hya"], ["Hydrus", "Hyi"], ["Indus", "Ind"],
+    ["Lacerta", "Lac"], ["Leo", "Leo"], ["Leo Minor", "LMi"],
+    ["Lepus", "Lep"], ["Libra", "Lib"], ["Lupus", "Lup"],
+    ["Lynx", "Lyn"], ["Lyra", "Lyr"], ["Mensa", "Men"],
+    ["Microscopium", "Mic"], ["Monoceros", "Mon"], ["Musca", "Mus"],
+    ["Norma", "Nor"], ["Octans", "Oct"], ["Ophiuchus", "Oph"],
+    ["Orion", "Ori"], ["Pavo", "Pav"], ["Pegasus", "Peg"],
+    ["Perseus", "Per"], ["Phoenix", "Phe"], ["Pictor", "Pic"],
+    ["Pisces", "Psc"], ["Piscis Austrinus", "PsA"], ["Puppis", "Pup"],
+    ["Pyxis", "Pyx"], ["Reticulum", "Ret"], ["Sagitta", "Sge"],
+    ["Sagittarius", "Sgr"], ["Scorpius", "Sco"], ["Sculptor", "Scl"],
+    ["Scutum", "Sct"], ["Serpens", "Ser"], ["Sextans", "Sex"],
+    ["Taurus", "Tau"], ["Telescopium", "Tel"], ["Triangulum", "Tri"],
+    ["Triangulum Australe", "TrA"], ["Tucana", "Tuc"], ["Ursa Major", "UMa"],
+    ["Ursa Minor", "UMi"], ["Vela", "Vel"], ["Virgo", "Vir"],
+    ["Volans", "Vol"], ["Vulpecula", "Vul"]
+  ].map(function (item) {
+    return {
+      id: item[1].toLowerCase(),
+      name: item[0],
+      latin: item[1],
+      recordIds: linkedRecords[item[1]] || []
+    };
+  });
   var commonNames = {
     Ori: { alf: "Betelgeuse", bet: "Rigel", gam: "Bellatrix", zet: "Alnitak", eps: "Alnilam", dlt: "Mintaka", kap: "Saiph" },
     Tau: { alf: "Aldebaran", bet: "Elnath" },
@@ -100,6 +139,8 @@
   var historicalImage = document.getElementById("historical-art");
   var historicalCaption = document.getElementById("historical-plate-caption");
   var historicalSource = document.getElementById("historical-plate-source");
+  var historicalFigure = document.querySelector(".historical-plate");
+  var visualPair = document.querySelector(".visual-pair");
   var currentRegion = null;
 
   function esc(value) {
@@ -123,15 +164,20 @@
       var recordNames = regionRecords(region).map(function (record) {
         return record.title + " " + record.aliases.join(" ");
       }).join(" ");
-      return (region.name + " " + recordNames).toLowerCase().indexOf(query) !== -1;
+      var constellation = shapes.constellations[region.latin];
+      var starNames = constellation ? constellation.stars.map(function (star) {
+        return star.bayer + " " + region.latin + " " + designation(star, region) + " " + starName(star, region);
+      }).join(" ") : "";
+      return (region.name + " " + region.latin + " " + recordNames + " " + starNames)
+        .toLowerCase().indexOf(query) !== -1;
     });
 
-    list.innerHTML = filtered.map(function (region) {
+    list.innerHTML = filtered.length ? filtered.map(function (region) {
       var active = currentRegion && currentRegion.id === region.id ? " active" : "";
       return '<button type="button" class="region-button' + active + '" data-region="' + esc(region.id) + '">' +
         "<span>" + esc(region.name) + "</span>" +
         "<span>" + esc(region.latin) + "</span></button>";
-    }).join("");
+    }).join("") : '<p class="empty-state">No matching constellations.</p>';
 
     Array.prototype.forEach.call(list.querySelectorAll("[data-region]"), function (button) {
       button.addEventListener("click", function () {
@@ -161,9 +207,21 @@
       var denominator = sinCenterDec * Math.sin(dec) + cosCenterDec * cosDec * Math.cos(deltaRa);
       return {
         x: -(cosDec * Math.sin(deltaRa) / denominator),
-        y: (cosCenterDec * Math.sin(dec) - sinCenterDec * cosDec * Math.cos(deltaRa)) / denominator
+        y: (cosCenterDec * Math.sin(dec) - sinCenterDec * cosDec * Math.cos(deltaRa)) / denominator,
+        denominator: denominator
       };
     });
+    if (projected.some(function (point) { return !isFinite(point.x) || point.denominator <= 0.001; })) {
+      projected = stars.map(function (star) {
+        var ra = star.raHours * Math.PI / 12;
+        var dec = star.declination * Math.PI / 180;
+        var deltaRa = Math.atan2(Math.sin(ra - centerRa), Math.cos(ra - centerRa));
+        return {
+          x: -deltaRa * Math.cos(centerDec),
+          y: dec - centerDec
+        };
+      });
+    }
     var minX = Math.min.apply(null, projected.map(function (point) { return point.x; }));
     var maxX = Math.max.apply(null, projected.map(function (point) { return point.x; }));
     var minY = Math.min.apply(null, projected.map(function (point) { return point.y; }));
@@ -202,8 +260,20 @@
 
   function drawChart(region) {
     var constellation = shapes.constellations[region.latin];
-    var positions = projectStars(constellation.stars);
     while (svg.children.length > 2) svg.removeChild(svg.lastChild);
+    if (!constellation) {
+      var empty = document.createElementNS("http://www.w3.org/2000/svg", "text");
+      empty.setAttribute("class", "chart-empty");
+      empty.setAttribute("x", 350);
+      empty.setAttribute("y", 260);
+      empty.textContent = "Star-pattern data is not available for this region yet.";
+      svg.appendChild(empty);
+      document.getElementById("chart-title").textContent = region.name + " chart data unavailable";
+      document.getElementById("chart-description").textContent =
+        "No star-pattern data is currently available for " + region.name + ".";
+      return;
+    }
+    var positions = projectStars(constellation.stars);
 
     constellation.lines.forEach(function (line) {
       for (var index = 1; index < line.stars.length; index += 1) {
@@ -243,7 +313,7 @@
 
     document.getElementById("chart-title").textContent = region.name + " modern star pattern, J2000.0";
     document.getElementById("chart-description").textContent =
-      "Stars plotted using Sky and Telescope J2000.0 right ascension and declination. The historical figure is shown separately and is not geometrically registered to this chart.";
+      "Stars plotted using Sky and Telescope J2000.0 right ascension and declination. Where available, the historical figure is shown separately and is not geometrically registered to this chart.";
   }
 
   function selectRegion(regionId) {
@@ -253,20 +323,23 @@
     currentRegion = region;
     drawChart(region);
     var plate = historicalPlates[region.latin];
-    historicalImageLink.href = plate.src;
-    historicalImage.src = plate.src;
-    historicalImage.alt = plate.alt;
-    historicalCaption.textContent = plate.caption;
-    historicalSource.href = plate.source;
+    historicalFigure.hidden = !plate;
+    visualPair.classList.toggle("visual-pair--single", !plate);
+    if (plate) {
+      historicalImageLink.href = plate.src;
+      historicalImage.src = plate.src;
+      historicalImage.alt = plate.alt;
+      historicalCaption.textContent = plate.caption;
+      historicalSource.href = plate.source;
+    }
     label.innerHTML = "<span>J2000.0 STAR POSITIONS</span><strong>" + esc(region.name) + "</strong>";
     kind.textContent = "IAU SKY REGION · " + esc(region.latin);
     title.textContent = region.name;
 
-    var regionRecord = recordById(region.recordIds[0]);
     var items = regionRecords(region);
-    summary.textContent = region.id === "orion"
+    summary.textContent = region.latin === "Ori"
       ? "Orion's modern star positions are shown beside Sidney Hall's historical figure. The visible stars lie at different distances and are not one physical group."
-      : (regionRecord ? regionRecord.summary : "Existing Library records for this sky region are listed below.");
+      : (items.length ? items[0].summary : "No Library articles are indexed for this IAU sky region yet.");
 
     recordList.innerHTML = items.map(function (record) {
       return '<li><button type="button" data-record="' + esc(record.id) + '">' +
@@ -302,9 +375,11 @@
     return ids.indexOf(id) === index;
   });
   var indexedCount = indexedIds.filter(recordById).length;
+  var plottedCount = Object.keys(shapes.constellations).length;
   document.getElementById("record-count").textContent =
-    indexedCount + " records · " + shapes.epoch + " positions";
+    plottedCount + "/" + regions.length + " regions plotted · " + indexedCount +
+    " Library records · " + shapes.epoch;
 
   renderList();
-  selectRegion("orion");
+  selectRegion("ori");
 })();

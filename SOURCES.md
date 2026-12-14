@@ -2,17 +2,24 @@
 
 ## Starter Star Map
 
-The Star Map's starter coordinates and line connections are adapted from
+The Star Map's coordinates and line connections are adapted from
 Sky & Telescope's *SnT_constellations.txt*, a constellation line and coordinate
 dataset supplied by Sky & Telescope and current as of 2014. The source gives
 right ascension and north-polar distance for epoch J2000.0, along with line
 sequence and visual magnitude.
 
-The adapted subset in `data/star-map.js` contains nine starter constellations.
-North-polar distance was converted to declination; the app projects the
-coordinates into a gnomonic chart. This is a derivative dataset distributed
-under CC BY-SA 2.0. Attribute it to Sky & Telescope, link to the source and
-licence, and share adaptations under the same terms.
+The adapted data in `data/star-map.js` contains 86 constellation figures.
+North-polar distance was converted to declination, repeated coordinate entries
+were consolidated, and line sequences were retained. The source does not supply
+figures for Mensa or Microscopium, so those two IAU regions appear in the index
+without a chart. The source labels one Eridanus line group `Erj`; this adaptation
+normalises that apparent abbreviation typo to `Eri`.
+
+The app projects the coordinates into a gnomonic chart, with a local
+equirectangular fallback for regions that do not fit safely in that projection.
+This is a derivative dataset distributed under CC BY-SA 2.0. Attribute it to Sky
+& Telescope, link to the source and licence, and share adaptations under the
+same terms.
 
 - Original data and field/line definitions:
   [Stellarium Modern (Sky & Telescope) `SnT_constellations.txt`](https://github.com/Stellarium/stellarium/blob/de229965ce1951bb35fc5c73a210541e49648b91/skycultures/modern_st/SnT_constellations.txt)
@@ -60,3 +67,23 @@ The plate images remain separate from the J2000.0 charts so their historical
 orientation and the limits of their correspondence are clear. The image files
 are bundled in `assets/images/constellations/`; no image is loaded from the
 network at runtime.
+
+## Knowledge-house starter records
+
+The draft records in `data/knowledge.js` and `data/knowledge-volume-2.js`
+include source objects with links and specific sections or catalogue
+identifiers where available. The first batch includes Jung's *Collected Works*
+and Shamdasani's history of analytical psychology; the British Museum's
+Gilgamesh Flood Tablet and Rosetta Stone records; the Jewish Publication
+Society Tanakh and Society of Biblical Literature's Bible Odyssey; Smithsonian
+Human Origins and Global Volcanism Program records; Manatū Taonga's NZHistory
+treaty texts and comparison; UNESCO's Göbekli Tepe listing; Plato's *Republic*
+and the Stanford Encyclopedia of Philosophy; OpenStax *Astronomy 2e* and the
+Gaia mission paper; and the Israel Museum's Digital Dead Sea Scrolls.
+
+The second batch adds five draft entries to each non-astronomy house, drawing
+on scholarly reviews, primary texts, university references, museums, and public
+institutions. Each draft explains what its sources do and do not establish.
+Online references record 14 December 2026 as their access-check date. Some
+publisher and institutional sites block automated retrieval, so all draft
+citations still need direct review before an entry is marked reviewed.

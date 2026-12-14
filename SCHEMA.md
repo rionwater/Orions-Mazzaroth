@@ -20,6 +20,8 @@ Status: draft. Changes go through CHANGELOG.md. The page does not read this file
 - `related`: a list of `{ id, relation }`, where relation is one of: `sky_region`, `physical`, `cultural`, `textual`, `see_also`.
 - `revisions`: `{ rev, date, change, reason }`, newest first.
 
+The Library renderer accepts source objects with `author`, `title`, optional `edition`, `location`, `url`, and `accessDate` fields. HTTP(S) URLs are rendered as links. Existing plain-string sources remain supported for legacy records.
+
 ## Astronomy
 id: AST-PLE
 title: Pleiades (M45)

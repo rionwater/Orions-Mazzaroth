@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased: House records build-out
+- Added draft records for psyche, myth, religion, language, people, history, places, earth, philosophy, science and transmission in data/houses/ (one file per house, loaded after the knowledge files on the Library and Star Map pages).
+- Left out five records whose IDs Copilot already supplies (LAN-CUNEIFORM, REL-QURAN, REL-BHAGAVAD-GITA, TXT-DEAD-SEA-SCROLLS, TXT-LIBRARY-ALEXANDRIA), so each ID exists once.
+- Every new record has at least two sources. Wikipedia appears only as a lead. Records about living or Indigenous cultures, and the Māori language record, are marked as needing review by people from those communities.
+- Pending across the new records: primary texts and catalogues have not been checked for most entries, and disputed dates or figures are recorded as disputes.
+
 ## Unreleased: Review and housekeeping
 - Checked the Stage 3 snapshot: all JavaScript passes syntax checks, no credentials in the files, 82 records with no duplicate IDs and no broken `related` links.
 - Confirmed `data/astronomy.js` holds the 15 astronomy records through Mintaka, plus the Art of War record under transmission.
